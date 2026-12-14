@@ -1,0 +1,9 @@
+._*
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.rds
+*.h5
+*.prism
