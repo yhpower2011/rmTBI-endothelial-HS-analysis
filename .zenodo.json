@@ -3,8 +3,16 @@
   "description": "Analysis code for the study of brain endothelial heparan sulfate loss after repetitive mild traumatic brain injury in mice: R scripts for the vascular-enriched single-cell RNA sequencing dataset (GEO GSE351031) and Python scripts for the statistics and quantification graphs.",
   "upload_type": "software",
   "creators": [
-    {"name": "Yin, Huquan"}
+    {
+      "name": "Yin, Huquan"
+    }
   ],
-  "license": "MIT",
-  "keywords": ["traumatic brain injury", "heparan sulfate", "endothelial glycocalyx", "single-cell RNA sequencing", "blood-brain barrier"]
+  "license": "mit",
+  "keywords": [
+    "traumatic brain injury",
+    "heparan sulfate",
+    "endothelial glycocalyx",
+    "single-cell RNA sequencing",
+    "blood-brain barrier"
+  ]
 }
